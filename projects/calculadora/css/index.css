@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Iceberg&family=Solitreo&display=swap');
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #2c2c2c;
+    display: grid;
+    grid-template-columns: auto;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 20vh;
+}
+
+.font{
+    font-family: "Iceberg", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    color: azure;
+}
+
+.font2{
+    font-family: "Iceberg", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 35px;
+    color: azure;
+}
+
+.h2{
+    text-align: end;
+    color: azure;
+    background-color: #424242;
+    border-radius: 20px;
+}
+
+#buttons{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 100px 100px 100px 100px;
+    grid-template-rows: auto;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button{
+    background-color: #424242;
+    border-radius: 20px;
+    transition: linear 0.1s;
+}
+
+button:hover{
+    background-color: #2c2c2c;
+    transition: linear 0.1s;
+    cursor: pointer;
+}
+
+#container{
+    background-color: #1e1e1e;
+    padding: 10px;
+}

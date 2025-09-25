@@ -1,0 +1,79 @@
+body{
+    margin: 0;
+    background-color: rgb(29, 29, 29);
+}
+
+.final{
+    color: lightgreen;
+}
+
+.anda{
+    color: yellow;
+}
+
+.para{
+    color: lightcoral;
+}
+
+#image{
+    width: 400px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+#name{
+    margin-left: 20px;
+    font-size: 20px;
+    color: azure;
+}
+
+#contato{
+    margin-right: 20px;
+}
+
+#container{
+    justify-content: space-between;
+    background-color: rgb(19, 19, 19);
+    overflow: hidden;
+    display: flex;
+}
+
+a{
+    font-size: 20px;
+    text-decoration: none;
+    color: azure;
+    margin-top: 20px;
+}
+
+#footer{
+    display: flex;
+    justify-content: center;
+    color: rgb(180, 180, 180);
+}
+
+#carousel{
+    display: grid;
+    place-items: center;
+}
+
+.carousel-content{
+    background-color: rgb(19, 19, 19);
+    border: 8px solid rgb(19, 19, 19);
+    border-radius: 10px;
+    width: 40%;
+    text-align: center;
+}
+
+#gif{
+    border-radius: 20px;
+}
+
+#gif2{
+    width: 500px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+h1{
+    color: azure;
+}

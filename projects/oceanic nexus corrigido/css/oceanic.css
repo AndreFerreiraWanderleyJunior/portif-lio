@@ -1,0 +1,341 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Interface Geral */
+
+.interface {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Header */
+
+header{
+    width: 100%;
+    padding: 60px 4%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transition: 0.5s;
+}
+
+header.rolagem{
+    background-color: #032b44;
+    padding: 20px 4%;
+}
+
+img{
+    max-width: 150px;
+}
+
+header.rolagem img{
+    background-color: black;
+    padding: 6px 6px;
+    border-radius: 15px;
+}
+
+header ul{
+    list-style: none;
+}
+
+header ul li{
+    display: inline-block;
+    margin: 0 20px;
+    
+}
+
+header ul li a{
+    color: white;
+    text-decoration: none;
+}
+
+.banner{
+    height: 100vh;
+    background-image: url(../image/Fundos4.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.banner h1{
+    font-size: 40px;
+    color: white;
+}
+
+.banner h1 span{
+    color: #ffa74e;
+}
+
+.Cadastre-se{
+    padding: 10px 10px;
+}
+
+button{
+    background-color: white;
+    color: #00bfff;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    font-size: 1em;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/*"animação" dos botões do header*/
+
+header a{
+    color: rgb(63, 63, 63);
+    text-decoration: none;
+    display: inline-block;
+    transition: .2s linear;
+}
+
+header.rolagem a{
+    color: white;
+}
+
+header a:hover{
+    color: black;
+    transform: scale(1.05);
+    transition: .2s linear;
+}
+
+/*fim da "animação dos botões do header*/
+
+.container{
+    max-width: 1280px;
+    margin: auto;
+}
+
+/* Seção Topo do Site */
+.topo-do-site {
+    background-color: #caf0f8; /* Azul bem claro, lembrando o céu refletido na água */
+    padding: 60px 0;
+}
+
+.topo-do-site h1 {
+    font-size: 2.5em;
+    color: #0077b6; /* Azul oceânico profundo */
+}
+
+.topo-do-site p {
+    margin: 20px 0;
+    color: #555;
+}
+
+.topo-do-site .Login2 button {
+    background-color: #0077b6;
+    color: azure;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    font-size: 1em;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.topo-do-site .Login2 button:hover {
+    background-color: #90e0ef; /* Azul claro */
+}
+
+.topo-do-site .img-topo-site img {
+    max-width: 300px;
+}
+
+/* Nosso App */
+.NossoApp-box h3{
+    font-size: 25px;
+}
+
+section.NossoApp{
+    padding: 10px 4%;
+    margin-top: 30px;
+}
+
+.NossoApp .NossoApp-box{
+    color: #333;
+    padding: 40px;
+    width: 50%;
+    height: auto;
+    border:2px solid #0077b6;
+    margin-left: 10px;
+    border-radius: 20px;
+    display: inline-block;
+    text-align: center;
+    transition: .2s;
+} 
+
+.NossoApp .NossoApp-box:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 8px #0077b6;
+}
+
+.NossoApp .NossoApp-box i{
+    justify-content: center;
+    align-items: center;
+    color: #0077b6;
+    font-size: 70px;
+}
+
+.NossoApp .NossoApp-box p{
+    font-size: 15px;
+    margin: 15px 0;
+}
+
+/* Depoimentos */
+section.Depoimentos{
+    padding: 80px 4%;
+}
+
+section.Depoimentos .flex{
+    align-items: center;
+    gap: 60px;
+}
+
+.Depoimentos {
+    background-color: #caf0f8; /* Azul bem claro */
+    padding: 60px ;
+}
+
+.Depoimentos .txt-Depoimentos h1{
+    font-size: 20px;
+    color: #0077b6;
+    background-color: azure;
+    text-align: center;
+    padding: 10px;
+    border-radius: 50px;
+    max-width: 450px;
+    justify-self: center;
+    margin-bottom: 30px;
+}
+
+.Depoimentos .cards .card{
+    margin: 0px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.Depoimentos h1 {
+    font-size: 2.5em;
+    color: #0077b6;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+/*formatação da foto de usuario*/
+.card .user{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.card {
+    background-color: azure;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin: 10px;
+    width: 30%;
+}
+
+.card h3 {
+    font-size: 1.2em;
+    color: #0077b6;
+    margin-top: 10px;
+}
+
+.card p {
+    color: #555;
+}
+
+.stars {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.stars .star {
+    max-width: 40px;
+    min-width: 20px;
+}
+
+/* Formulário de Suporte */
+.formulario {
+    background-color: #f0f8ff; /* Azul claro */
+}
+
+/*formatação do suporte*/
+form{
+    max-width: 500px;
+    margin: 0 auto;
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+h2.titulo{
+    color: black;
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 10px;
+}
+
+button:hover, form .enviar input:hover{
+    box-shadow: 0px 0px 8px #0077b6;
+    transform: scale(1.05);
+    transition: .2s;
+}
+
+form input, form textarea{
+    width: 100%;
+    background-color: rgb(32, 32, 32);
+    border: 0;
+    outline: 0;
+    padding: 20px 15px;
+    border-radius: 15px;
+    color: azure;
+    font-size: 18px;
+}
+
+form textarea{
+    resize: none;
+    height: 200px;
+}
+
+form .enviar{
+    margin-top: 20px;
+    text-align: center;
+}
+
+form .enviar input{
+    width: 120px;
+    background-color: #0077b6;
+    color: azure;
+    cursor: pointer;
+    transition: .2s;
+}
